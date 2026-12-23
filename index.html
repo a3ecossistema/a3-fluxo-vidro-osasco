@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fluxo econômico do vidro em Osasco: pontos de coleta, capacidade e destinação</title>
+<meta name="description" content="Camada de dados do vidro em Osasco: organizações que recebem, volume potencial, distância até a indústria, preço de referência e o que ainda não está medido. A3 — Infraestrutura de Conexão Econômica.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--ink:#16202a;--mut:#5b6b7a;--line:#dde4ea;--ok:#0a6b4f;--warn:#8a5a00;--bg:#f7f9fb}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+header{background:var(--ink);color:#fff;padding:34px 20px 28px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+header .wrap{padding:0}
+header h1{font-size:28px;line-height:1.25;margin:0 0 10px;font-weight:700}
+header p{margin:0;color:#c8d3dd;font-size:15px}
+main{padding:28px 0 60px}
+h2{font-size:21px;margin:36px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 12px}
+ul{margin:0 0 14px;padding-left:20px}
+li{margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:var(--bg);font-weight:600}
+td.num{text-align:right;white-space:nowrap}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.02em;padding:1px 6px;border-radius:3px;margin-right:4px}
+.m{background:#e2f3ec;color:var(--ok)}
+.n{background:#fdf0d8;color:var(--warn)}
+.box{background:var(--bg);border-left:3px solid var(--ink);padding:14px 16px;margin:16px 0}
+.note{font-size:13.5px;color:var(--mut)}
+sup a{color:var(--mut);text-decoration:none}
+#map{height:420px;border:1px solid var(--line);margin:14px 0 8px}
+.src td{font-size:13px;word-break:break-word}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mut);font-size:13.5px}
+code{background:var(--bg);padding:1px 4px;border-radius:3px;font-size:13.5px}
+@media(max-width:640px){header h1{font-size:22px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Fluxo econômico do vidro em Osasco: pontos de coleta, capacidade e destinação</h1>
+<p>A3 — Infraestrutura de Conexão Econômica · Rodada 59 · atualizado em 22/12/2026</p>
+</div></header>
+<main><div class="wrap">
+
+<p>Esta página complementa dois materiais que já existem: o mapa <em>A3 — Fluxos de reciclagem em Osasco</em> (24 pontos em quatro camadas) e o artigo da Rodada 58. Aqui entra só a camada do vidro: quem recebe, quanto vidro existe no fluxo municipal, para onde ele iria e quanto custa levar.</p>
+<div class="box">
+<p><strong>Como ler.</strong> <span class="tag m">MEDIDO</span> número ou afirmação conferida na fonte pública indicada, na data da consulta. <span class="tag n">NÃO VERIFICADO</span> não há evidência pública suficiente. Ausência de informação não é prova de que a coisa não exista.</p>
+<p class="note">Nenhum contato foi feito com as organizações citadas. Não existe parceria, proposta, autorização ou interesse confirmado de qualquer uma delas. Nenhum dado privado foi usado.</p>
+</div>
+
+<h2>1. O que já estava registrado, e o que esta página acrescenta</h2>
+<ul>
+<li><span class="tag m">MEDIDO</span> O mapa público tem 24 pontos em quatro camadas: Coleta (9 ecopontos, 4 mini-ecopontos e 1 PEV), Triagem (Cooperareis, Coopernatuz, Coopermundi e Jogo Limpo), Transformação (Aparas Pimentel, CBS Aparas, PGP Sacolas e Nutre Norte) e Destino final (Aterro Sanitário de Osasco). Conferido no arquivo KML público do mapa em 22/12/2026.<sup><a href="#s1">1</a></sup></li>
+<li>Coopernatuz e Coopermundi já estavam no mapa. PH Sustentabilidade e Independência Sucata não estavam: entram aqui como nós novos, sem duplicar ponto.</li>
+<li>A Rodada 52 criou o mapa; a Rodada 58 mediu a ponta do vidro (481 t/dia potencialmente recicláveis contra 3,71 t/dia comercializadas) e apontou a Massfix como destino industrial. Esta página não repete o artigo da 58.<sup><a href="#s2">2</a></sup></li>
+</ul>
+
+<h2>2. As quatro organizações, critério por critério</h2>
+<p>Seis perguntas para cada uma: recebe vidro, separa por tipo, tem onde armazenar, quanto movimenta, coleta e transporta, e para onde vende. Cada resposta leva o seu estado.</p>
+<table>
+<thead><tr><th style="width:20%">Organização</th><th>Recebe vidro</th><th>Separa por tipo</th><th>Armazenamento</th><th>Volume</th><th>Coleta e transporte</th><th>Destinação comercial</th></tr></thead>
+<tbody>
+<tr>
+<td><strong>PH Sustentabilidade</strong><br><span class="note">Rua Francisco Diogo de Assis Vasconcelos, 157 — Piratininga, Osasco</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span> O site próprio tem uma seção "Reciclagem de vidros", mas ela é conteúdo educativo sobre o material. Os serviços declarados são gerenciamento de resíduos, PGRS, logística reversa e atendimento ao setor público. Não há declaração de recebimento de vidro.<sup><a href="#s3">3</a></sup></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span> Não há frota ou rota declarada em fonte pública consultada.</td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+</tr>
+<tr>
+<td><strong>Coopernatuz</strong><br><span class="note">Rua Henkel, 80 — Jardim Industrial Anhanguera, Osasco</span></td>
+<td><span class="tag m">MEDIDO</span> A lista municipal de materiais recicláveis e o cadastro da cooperativa incluem vidro; a SEPLAG cita vidro entre os materiais que passam pela esteira de triagem da central.<sup><a href="#s4">4</a></sup><sup><a href="#s5">5</a></sup></td>
+<td><span class="tag n">NÃO VERIFICADO</span> A esteira separa materiais; separação de vidro por cor ou tipo não é declarada.</td>
+<td><span class="tag n">NÃO VERIFICADO</span> O galpão passou por reforma financiada pelo BNDES (obra iniciada em 2015); a capacidade de armazenamento não é publicada.</td>
+<td><span class="tag m">MEDIDO</span> 20 t/mês de todos os materiais comercializados, com 24 cooperados (SEPLAG, 2015) e meta de 120 t/mês após a reforma. Vidro, separado, <span class="tag n">NÃO VERIFICADO</span>.<sup><a href="#s5">5</a></sup></td>
+<td><span class="tag m">MEDIDO</span> Recebe a coleta seletiva do programa municipal. CNPJ ativo (base set/2026).<sup><a href="#s4">4</a></sup></td>
+<td><span class="tag n">NÃO VERIFICADO</span> Comprador e preço do vidro não são públicos.</td>
+</tr>
+<tr>
+<td><strong>Coopermundi</strong><br><span class="note">Rua Alfredo Benincasa, s/n — Jardim Iguaçu, Osasco</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span> É uma das cooperativas do programa municipal; materiais aceitos não são declarados em fonte pública consultada.<sup><a href="#s6">6</a></sup></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+<td><span class="tag m">MEDIDO</span> Consta no registro estadual de entidades de catadores (SIGOR, ago/2020) e no programa municipal de coleta seletiva.<sup><a href="#s6">6</a></sup></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+</tr>
+<tr>
+<td><strong>Independência Sucata</strong><br><span class="note">Av. Fuad Auada, 83 — Bonfim; filial na Rua André Rovai, 936 — Osasco</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span> As páginas públicas da empresa descrevem compra de sucata, papéis e recicláveis; vidro não é mencionado em nenhuma delas.<sup><a href="#s7">7</a></sup></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+<td><span class="tag m">MEDIDO</span> Frota própria de caminhões, caçambas e escavadeiras, com coleta na porta e pagamento à vista, declarada pela empresa. Duas unidades em Osasco.<sup><a href="#s7">7</a></sup></td>
+<td><span class="tag n">NÃO VERIFICADO</span></td>
+</tr>
+</tbody>
+</table>
+<p class="note">Resultado da verificação: nenhuma das quatro tem volume de vidro medido em fonte pública. Uma (Coopernatuz) tem recebimento de vidro confirmado; duas têm a existência e o vínculo com a coleta municipal confirmados, mas não o material; uma (PH) tem apenas menção educativa ao vidro e uma (Independência) não menciona vidro.</p>
+
+<h2>3. Massfix: o que a empresa publica</h2>
+<table>
+<thead><tr><th style="width:32%">Condição</th><th>Estado e fonte</th></tr></thead>
+<tbody>
+<tr><td>Recebe e fornece todo tipo de vidro, com coleta e caçambas</td><td><span class="tag m">MEDIDO</span> Site da empresa, 22/12/2026: "reciclamos todo tipo de vidro", frota diversificada, caçambas e equipe especializada.<sup><a href="#s8">8</a></sup></td></tr>
+<tr><td>Porte e presença</td><td><span class="tag m">MEDIDO</span> 34 anos, 18+ estados, unidades em Mogi das Cruzes, Guarulhos, Contagem, Cariacica, Brasília, Barra Velha e Aparecida de Goiânia (site, 22/12/2026).<sup><a href="#s8">8</a></sup></td></tr>
+<tr><td>Capacidade da planta de Mogi das Cruzes</td><td><span class="tag m">MEDIDO</span> "mais de 500 t/dia" de vidro recuperado, processo automático com separadores ópticos, um ano após o início da nova linha — declaração do fornecedor do equipamento (PICVISA).<sup><a href="#s9">9</a></sup></td></tr>
+<tr><td>Volume histórico</td><td><span class="tag m">MEDIDO</span> 12 mil t/mês de cacos recolhidos, 20 caminhões e 110 funcionários na unidade de Guarulhos em 2015 (Anavidro). Faturamento de R$ 105 milhões em 2022 (Forbes).<sup><a href="#s10">10</a></sup><sup><a href="#s11">11</a></sup></td></tr>
+<tr><td>Sinal sobre Osasco</td><td><span class="tag m">MEDIDO</span> Post da própria Massfix em 18/03/2025: "hoje visitamos os Ecopontos de Osasco, buscando soluções para aumentar o reaproveitamento dos resíduos de vidro e fortalecer a reciclagem". É uma declaração da empresa sobre uma visita. Não é parceria, não é compromisso, não é preço.<sup><a href="#s12">12</a></sup></td></tr>
+<tr><td>Preço pago ao fornecedor, volume mínimo, quem paga o frete</td><td><span class="tag n">NÃO VERIFICADO</span> Nada publicado. É o dado que falta para fechar a conta.</td></tr>
+</tbody>
+</table>
+
+<h2>4. O vidro que existe no fluxo de Osasco</h2>
+<table>
+<thead><tr><th>Indicador</th><th>Número</th><th>Estado e fonte</th></tr></thead>
+<tbody>
+<tr><td>Resíduos coletados no município</td><td class="num">760 t/dia</td><td><span class="tag m">MEDIDO</span> Plano Municipal de Gestão Integrada de Resíduos Sólidos (PMGIRS, 2016, base 2014).<sup><a href="#s13">13</a></sup></td></tr>
+<tr><td>Potencialmente recicláveis</td><td class="num">481 t/dia</td><td><span class="tag m">MEDIDO</span> PMGIRS 2016: 31,9% do total, referência IPEA.<sup><a href="#s13">13</a></sup></td></tr>
+<tr><td>Chegam às centrais de triagem</td><td class="num">5,35 t/dia</td><td><span class="tag m">MEDIDO</span> PMGIRS 2016.<sup><a href="#s13">13</a></sup></td></tr>
+<tr><td>Efetivamente comercializadas</td><td class="num">3,71 t/dia</td><td><span class="tag m">MEDIDO</span> PMGIRS 2016. O próprio plano escreve que isso equivale a 1,4% do material potencialmente reciclável.<sup><a href="#s13">13</a></sup></td></tr>
+<tr><td>Vidro na gravimetria do município</td><td class="num">1,62%</td><td><span class="tag m">MEDIDO</span> Gravimetria de Osasco (Operator/Ecoosasco, 2023), publicada no 1º Inventário de Emissões de Gases de Efeito Estufa de Osasco, 2025.<sup><a href="#s14">14</a></sup></td></tr>
+<tr><td>Vidro na referência usada pelo plano</td><td class="num">2,4%</td><td><span class="tag m">MEDIDO</span> Estimativa IPEA (1995–2008) adotada pelo PMGIRS 2016.<sup><a href="#s13">13</a></sup></td></tr>
+<tr><td>Massa de vidro no fluxo municipal</td><td class="num">12,3 a 18,2 t/dia</td><td><span class="tag m">MEDIDO</span> Cálculo sobre os dois números acima (760 t/dia × 1,62% e × 2,4%). Em 30 dias: 369 a 547 t.</td></tr>
+<tr><td>Vidro comercializado hoje pelas cooperativas</td><td class="num">—</td><td><span class="tag n">NÃO VERIFICADO</span> Não existe série pública de venda por material nas cooperativas de Osasco.</td></tr>
+</tbody>
+</table>
+<p>O que isso quer dizer: existe entre 12 e 18 toneladas de vidro por dia no lixo de Osasco, e o município consegue levar às centrais de triagem menos de 1% do que é reciclável. O gargalo não é a existência do material nem a capacidade da indústria — é a captura e a organização da coleta entre quem gera e quem processa.</p>
+
+<h2>5. A conta, só com o que está medido</h2>
+<h3>Quanto vale a tonelada</h3>
+<ul>
+<li><span class="tag m">MEDIDO</span> R$ 0,23/kg = <strong>R$ 230 por tonelada</strong> de caco misto, média das vendas registradas por três cooperativas em São Paulo em outubro de 2026, faixa de R$ 0,20 a R$ 0,25 (Valorix, a partir de notas fiscais).<sup><a href="#s15">15</a></sup></li>
+<li><span class="tag m">MEDIDO</span> R$ 0,12 a R$ 0,23/kg, média nacional de R$ 0,21/kg, no Anuário da Reciclagem 2025 (Instituto Cidades Sustentáveis).<sup><a href="#s16">16</a></sup></li>
+<li><span class="note">Esses são preços de mercado de cooperativas, não o preço da Massfix. O preço da Massfix é <span class="tag n">NÃO VERIFICADO</span>.</span></li>
+</ul>
+<h3>Quanto custa levar</h3>
+<p>Piso mínimo de frete rodoviário em vigor desde 30/09/2026 (Tabela A, carga geral): R$ 4,0738/km + R$ 451,84 por viagem em caminhão de 2 eixos; R$ 5,2177/km + R$ 541,86 em caminhão de 3 eixos. Distâncias por rota rodoviária, com coordenada aproximada do destino (CEP) — é estimativa de rota, não cotação.<sup><a href="#s17">17</a></sup></p>
+<table>
+<thead><tr><th>Rota</th><th class="num">Distância</th><th class="num">Piso 2 eixos</th><th class="num">Piso 3 eixos</th><th class="num">Por tonelada, carga de 10 t</th></tr></thead>
+<tbody>
+<tr><td>Coopernatuz → Massfix Guarulhos</td><td class="num">34,3 km</td><td class="num">R$ 592</td><td class="num">R$ 721</td><td class="num">R$ 59 a 72</td></tr>
+<tr><td>Coopermundi → Massfix Guarulhos</td><td class="num">40,8 km</td><td class="num">R$ 618</td><td class="num">R$ 755</td><td class="num">R$ 62 a 76</td></tr>
+<tr><td>Coopernatuz → Massfix Mogi das Cruzes</td><td class="num">77,7 km</td><td class="num">R$ 768</td><td class="num">R$ 947</td><td class="num">R$ 77 a 95</td></tr>
+<tr><td>Coopermundi → Massfix Mogi das Cruzes</td><td class="num">84,2 km</td><td class="num">R$ 795</td><td class="num">R$ 981</td><td class="num">R$ 79 a 98</td></tr>
+</tbody>
+</table>
+<h3>O que sobra</h3>
+<p>Com R$ 230 por tonelada de receita e o piso legal de frete, o transporte consome de <strong>26% a 43%</strong> da receita bruta por tonelada antes de qualquer outro custo. Ainda faltam, na conta: mão de obra de triagem, rejeito (a leitura da Rodada 58 registra 30% a 40% de rejeito nas cooperativas de Osasco), armazenamento, e o preço que a Massfix realmente paga.</p>
+<div class="box"><p><strong>Remuneração possível da A3:</strong> <span class="tag n">NÃO VERIFICADO</span>. Não há base medida para percentual, taxa ou margem. Qualquer número aqui seria invenção, então não há número.</p></div>
+
+<h2>6. O que impede a operação hoje</h2>
+<ol>
+<li>Nenhuma das quatro organizações tem volume de vidro medido em fonte pública. Só existe volume agregado de todos os materiais.</li>
+<li>A Massfix não publica preço de compra, volume mínimo nem quem paga o frete. Sem isso, a receita por tonelada é referência de mercado, não receita real.</li>
+<li>PH Sustentabilidade e Independência Sucata não declaram vidro em nenhuma fonte consultada. Podem simplesmente não operar com vidro.</li>
+<li>O frete rodoviário, no piso legal, já consome de 26% a 43% da receita bruta por tonelada antes de triagem, rejeito e armazenamento.</li>
+<li>A planta com a maior capacidade declarada (Mogi das Cruzes, 500+ t/dia) é também a mais distante: 76 a 84 km, o dobro do custo de frete por tonelada da unidade de Guarulhos.</li>
+</ol>
+<p>Duas estruturas municipais entram nessa conta e não estavam no mapa: o primeiro Centro de Apoio à Logística Reversa, inaugurado em 19/11/2025 no Portal D'Oeste, que recebe vidro, papelão e plástico, e o conjunto de ecopontos que já retirava cerca de mil toneladas de resíduos por mês da cidade em 2024.<sup><a href="#s18">18</a></sup><sup><a href="#s19">19</a></sup> Em 2019, as três cooperativas do programa municipal movimentavam pouco mais de 100 t/mês de todos os materiais, com 51 catadores cadastrados.<sup><a href="#s20">20</a></sup></p>
+
+<h2>7. O que falta medir para a operação existir</h2>
+<p>Estas quatro medições fecham ou descartam a operação. Todas exigem conversa com as partes, e contato não foi feito nesta rodada.</p>
+<ol>
+<li>Preço da Massfix para caco misto e para vidro separado por cor, entregue em Guarulhos e em Mogi das Cruzes, com volume mínimo e definição de quem paga o frete.</li>
+<li>Volume atual de vidro em cada cooperativa, quanto é vendido hoje, para quem e por quanto.</li>
+<li>Se PH e Independência compram ou recebem vidro, em que quantidade e para onde vendem.</li>
+<li>Custo real de uma coleta programada em Osasco (cotação de transportadora), e não o piso legal.</li>
+</ol>
+<p>Com essas quatro respostas, o indicador que decide é simples: o custo de conectar uma tonelada conhecida de vidro a um destino efetivo, comparado ao valor econômico recuperado. Hoje o lado do custo tem piso de frete e o lado da receita tem preço de mercado. O meio — o preço real do comprador — está vazio.</p>
+
+<h2>8. Mapa complementar</h2>
+<p>Camada do vidro: as quatro organizações investigadas e as duas unidades da Massfix. O mapa principal, com os 24 pontos de coleta, triagem, transformação e destino, continua no endereço da Rodada 52. Coordenadas das unidades da Massfix são aproximadas pelo CEP.</p>
+<div id="map"></div>
+<p class="note">Pontos: <span style="color:#0a6b4f">■</span> organizações em Osasco · <span style="color:#8a5a00">■</span> unidades da Massfix (fora do município).</p>
+
+<h2>9. Fontes</h2>
+<table class="src">
+<thead><tr><th style="width:4%">#</th><th style="width:46%">Fonte</th><th>URL</th><th style="width:12%">Consulta</th></tr></thead>
+<tbody>
+<tr id="s1"><td>1</td><td>Mapa A3 — Fluxos de reciclagem em Osasco (24 pontos, 4 camadas), arquivo KML público</td><td>https://www.google.com/maps/d/viewer?mid=1CXWJiTUxC02oqe1BS_i624rJU4X1cZ4</td><td>22/12/2026</td></tr>
+<tr id="s2"><td>2</td><td>A3 — Registro de rodadas (rodadas 52 e 58)</td><td>https://a3ecossistema.github.io/a3-rodadas/</td><td>22/12/2026</td></tr>
+<tr id="s3"><td>3</td><td>PH Sustentabilidade — site e página de gerenciamento de resíduos</td><td>https://www.phsustentabilidade.com.br/serviços/gerenciamento_de_residuos</td><td>22/12/2026</td></tr>
+<tr id="s4"><td>4</td><td>Prefeitura de Osasco — DIGRES (coleta seletiva, PEV, cooperativas, materiais recicláveis); cadastro da Coopernatuz (base CNPJ set/2026)</td><td>https://osasco.sp.gov.br/digres/ · https://hopees.com.br/cooperativa/2267/</td><td>22/12/2026</td></tr>
+<tr id="s5"><td>5</td><td>SEPLAG Osasco — visita à central de triagem Coopernatuz, obra BNDES, 24/09/2015</td><td>https://seplag.osasco.sp.gov.br/Noticia/Detail/20</td><td>22/12/2026</td></tr>
+<tr id="s6"><td>6</td><td>SIGOR / Secretaria de Infraestrutura e Meio Ambiente de SP — Entidades Catadores, ago/2020; Programa Osasco Recicla</td><td>https://sigam.ambiente.sp.gov.br/sigam3/repositorio/506/documentos/Entidades%20Catadores_SIGOR%20Reciclagem_ago2020.pdf · https://osasco.sp.gov.br/programa-osasco-recicla/</td><td>22/12/2026</td></tr>
+<tr id="s7"><td>7</td><td>Independência Sucata — site, compra de sucata e página de contato (endereços)</td><td>https://independenciasucata.com.br/compra-sucata-papeis-reciclaveis-em-sp/</td><td>22/12/2026</td></tr>
+<tr id="s8"><td>8</td><td>Massfix — site institucional e página de Pontos de Entrega Voluntária</td><td>https://www.massfix.com.br/ · https://www.massfix.com.br/pontos-de-entrega-voluntaria</td><td>22/12/2026</td></tr>
+<tr id="s9"><td>9</td><td>PICVISA — caso Massfix: 500+ t/dia de vidro recuperado em Mogi das Cruzes</td><td>https://picvisa.com/es/massfix-reciclando-vidrio-en-sao-paulo/</td><td>22/12/2026</td></tr>
+<tr id="s10"><td>10</td><td>Anavidro — Massfix, 20/01/2015 (12 mil t/mês, 20 caminhões, 110 funcionários)</td><td>https://www.anavidro.com.br/massfix-unica-empresa-do-mercado-que-recicla-todo-tipo-de-vidro/</td><td>22/12/2026</td></tr>
+<tr id="s11"><td>11</td><td>Forbes Brasil — Massfix fatura R$ 105 milhões em 2022, 11/01/2023</td><td>https://forbes.com.br/forbes-esg/2023/01/massfix-fatura-r-105-milhoes-em-2022-com-reciclagem-de-vidro/</td><td>22/12/2026</td></tr>
+<tr id="s12"><td>12</td><td>Massfix no LinkedIn — visita aos ecopontos de Osasco, 18/03/2025</td><td>https://pt.linkedin.com/posts/massfixoficial_hoje-visitamos-os-ecopontos-de-osasco-buscando-activity-7307850548710379521-yrVz</td><td>22/12/2026</td></tr>
+<tr id="s13"><td>13</td><td>Osasco — Plano Municipal de Gestão Integrada de Resíduos Sólidos (2016), capítulo de coleta seletiva e composição gravimétrica</td><td>https://smastr16.blob.core.windows.net/cpla/2017/05/osasco.pdf</td><td>22/12/2026</td></tr>
+<tr id="s14"><td>14</td><td>Osasco — 1º Inventário de Emissões de Gases de Efeito Estufa, jul/2025 (gravimetria 2023: vidro 1,62%)</td><td>https://osasco.sp.gov.br/wp-content/uploads/2025/09/1inventarioegee.pdf</td><td>22/12/2026</td></tr>
+<tr id="s15"><td>15</td><td>Valorix — preço médio dos materiais recicláveis no Brasil, outubro de 2026 (caco misto R$ 0,23/kg em SP)</td><td>https://valorix.me/precos-reciclaveis</td><td>22/12/2026</td></tr>
+<tr id="s16"><td>16</td><td>Anuário da Reciclagem 2025 (Instituto Cidades Sustentáveis) — vidro R$ 0,12 a R$ 0,23/kg</td><td>https://ics.eco.br/wp-content/uploads/2026/01/2025-Anuario-da-Reciclagem-ICS-1.pdf</td><td>22/12/2026</td></tr>
+<tr id="s17"><td>17</td><td>ANTT — Portaria SUROC nº 22/2026, Tabela A (piso mínimo de frete, vigente desde 30/09/2026), coeficientes publicados</td><td>https://www.teraserv.com.br/ferramentas/piso-minimo-de-frete/carga-geral</td><td>22/12/2026</td></tr>
+<tr id="s18"><td>18</td><td>Prefeitura de Osasco — primeiro Centro de Apoio à Logística Reversa, 24/11/2025</td><td>https://osasco.sp.gov.br/osasco-inaugura-primeiro-centro-de-apoio-a-logistica-reversa/</td><td>22/12/2026</td></tr>
+<tr id="s19"><td>19</td><td>Prefeitura de Osasco — ecopontos retiram cerca de mil toneladas de resíduos por mês, 02/07/2024</td><td>https://osasco.sp.gov.br/ecopontos-retiram-das-ruas-cerca-de-mil-toneladas-de-residuos-por-mes/</td><td>22/12/2026</td></tr>
+<tr id="s20"><td>20</td><td>Osasco Fácil / assessoria da Prefeitura — cooperativas retiram mais de 100 t/mês, 27/03/2019</td><td>https://www.osascofacil.com.br/noticias/cooperados-da-reciclagem-retiram-mais-de-100-tmes-de-material-das-ruas-de-osasco-3295</td><td>22/12/2026</td></tr>
+</tbody>
+</table>
+
+</div></main>
+<footer><div class="wrap">
+<p><strong>A3 — Infraestrutura de Conexão Econômica.</strong> Rodada 59, publicada em 22/12/2026. Método: leitura de fontes públicas e de arquivos abertos das próprias organizações; nenhum contato, proposta, conta criada ou gasto. Onde não havia evidência, está escrito NÃO VERIFICADO.</p>
+<p>Este material descreve capacidade e condições públicas. Não descreve operação executada, parceria firmada ou receita recebida. Receita recebida atribuível a esta rodada: R$ 0,00.</p>
+</div></footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+var pts=[
+ ["Coopernatuz — Osasco",-23.486291,-46.783429,"#0a6b4f","Recebe vidro (DIGRES/HOPE). Volume de vidro não verificado."],
+ ["Coopermundi — Osasco",-23.552344,-46.818212,"#0a6b4f","Cooperativa do programa municipal (SIGOR 2020). Materiais não declarados."],
+ ["PH Sustentabilidade — Osasco",-23.5188317,-46.7947556,"#0a6b4f","Gerenciamento de resíduos. Vidro: só menção educativa no site."],
+ ["Independência Sucata — Osasco",-23.5257373,-46.7738541,"#0a6b4f","Compra sucata, papéis e recicláveis. Vidro não mencionado."],
+ ["Massfix Guarulhos",-23.46278,-46.53333,"#8a5a00","Unidade Guarulhos (coordenada aproximada pelo CEP)."],
+ ["Massfix Mogi das Cruzes",-23.52278,-46.18833,"#8a5a00","Planta com 500+ t/dia de vidro (PICVISA). Coordenada aproximada pelo CEP."]
+];
+var map=L.map('map');
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap'}).addTo(map);
+pts.forEach(function(p){
+ L.circleMarker([p[1],p[2]],{radius:9,color:p[3],weight:2,fillColor:p[3],fillOpacity:.65}).addTo(map).bindPopup('<strong>'+p[0]+'</strong><br>'+p[4]);
+});
+var g=L.featureGroup(pts.slice(0,4).map(function(p){return L.marker([p[1],p[2]]);}));
+map.fitBounds([[Math.min.apply(null,pts.map(function(p){return p[1]})),Math.min.apply(null,pts.map(function(p){return p[2]}))],[Math.max.apply(null,pts.map(function(p){return p[1]})),Math.max.apply(null,pts.map(function(p){return p[2]}))]],{padding:[30,30]});
+</script>
+</body></html>
